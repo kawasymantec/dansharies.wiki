@@ -36,3 +36,4 @@
     data.baasurlbase = "https://mb.api.cloud.nifty.com/2013-09-01/applications/J2MyTSYNctp6tx7e/publicFiles/";
 
 　　ファイルストアの特定のファイルを見たら、大体わかる
+　　（上記の「J2MyTSYNctp6tx7e」を、自分のmBaaSのURLに合わせる）
